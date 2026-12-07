@@ -9,5 +9,13 @@
   "author": "",
   "license": "ISC",
   "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/morningstar200/Exercices-javascript.git"
+  },
+  "bugs": {
+    "url": "https://github.com/morningstar200/Exercices-javascript/issues"
+  },
+  "homepage": "https://github.com/morningstar200/Exercices-javascript#readme",
   "description": ""
 }
